@@ -1,0 +1,10 @@
+# Streamlit application UI
+streamlit>=1.51.0
+
+# Browser webcam streaming (WebRTC) and video frame objects
+streamlit-webrtc>=0.79.1
+av>=15.1.0
+
+# YOLO26 model plus headless OpenCV for cloud/server deployment
+# This package exposes the `ultralytics` Python module and uses headless OpenCV.
+ultralytics-opencv-headless>=8.4.63
